@@ -1,0 +1,21 @@
+:root{--bg:#14121f;--card:#221f33;--ink:#f6f3ff;--mute:#aaa3c4;--hot:#ffb02e;--go:#4fe0a5;--stop:#ff5d73}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header,main{max-width:460px;margin:auto;padding:14px 16px}
+header{display:flex;justify-content:space-between}
+header span,.mute{color:var(--mute)}
+h1{font-size:1.6rem;line-height:1.25;margin:.4em 0}
+.card{background:var(--card);border-radius:18px;padding:16px;margin:12px 0}
+button{font:inherit;border:0;border-radius:14px;padding:14px;width:100%;margin:6px 0;cursor:pointer;background:var(--hot);color:#1b1300;font-weight:700}
+button.alt{background:var(--card);color:var(--ink);border:1px solid #4a4466}
+button:disabled{opacity:.45}
+.mic{width:128px;height:128px;border-radius:50%;display:block;margin:18px auto;font-size:1rem}
+.mic.on{background:var(--stop);color:#fff}
+.timer{text-align:center;font-size:2rem;font-variant-numeric:tabular-nums}
+.meter{height:12px;background:#38334f;border-radius:9px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--go);width:0;transition:width .15s}
+.tag{color:var(--hot);font-size:.78rem;text-transform:uppercase;letter-spacing:.08em}
+.big{font-size:3rem;font-weight:800;color:var(--go);margin:0}
+table{width:100%;border-collapse:collapse}td,th{padding:6px 4px;text-align:right}td:first-child,th:first-child{text-align:left}
+audio{width:100%;margin:8px 0}
+.err{border:1px solid var(--stop)}
